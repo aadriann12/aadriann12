@@ -21,6 +21,14 @@
       <a href="https://mimipet.vercel.app/"><strong>Jugar a MimiPet →</strong></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://subly-es.vercel.app/"><img src="https://raw.githubusercontent.com/aadriann12/subly/main/docs/subly.png" width="72%" alt="Subly y su calculadora de gastos mensuales y anuales"></a>
+      <h3>Subly</h3>
+      <p>Organiza tus suscripciones, consulta los próximos cobros y simula cuánto ahorrarías al cambiar de plan.</p>
+      <a href="https://subly-es.vercel.app/preview"><strong>Probar Subly →</strong></a> · <a href="https://github.com/aadriann12/subly">Ver código</a>
+    </td>
+  </tr>
 </table>
 
 ## 🛠️ Tecnologías y herramientas
